@@ -4,3 +4,4 @@
 - **2024-10-31**: document test scenarios and behavior for `notebooks/D-DBA-25-0014.ipynb`.
 - **2024-11-02**: verify local run and update notes for `notebooks/Untitled.ipynb`.
 - **2024-11-02**: verify local run and update notes for `notebooks/Untitled.ipynb`.
+- **2024-11-03**: add study notes and checkpoints for `notebooks/Untitled1.ipynb`.
