@@ -5,3 +5,4 @@
 - **2024-11-02**: verify local run and update notes for `notebooks/Untitled.ipynb`.
 - **2024-11-02**: verify local run and update notes for `notebooks/Untitled.ipynb`.
 - **2024-11-03**: add study notes and checkpoints for `notebooks/Untitled1.ipynb`.
+- **2024-11-06**: document test scenarios and behavior for `notebooks/Untitled2.ipynb`.
