@@ -7,3 +7,4 @@
 - **2024-11-03**: add study notes and checkpoints for `notebooks/Untitled1.ipynb`.
 - **2024-11-06**: document test scenarios and behavior for `notebooks/Untitled2.ipynb`.
 - **2024-11-06**: document test scenarios and behavior for `notebooks/Untitled2.ipynb`.
+- **2024-11-08**: refactor notes and review edge cases for `notebooks/Untitled3.ipynb`.
