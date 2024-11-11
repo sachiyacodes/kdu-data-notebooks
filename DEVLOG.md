@@ -10,3 +10,4 @@
 - **2024-11-08**: refactor notes and review edge cases for `notebooks/Untitled3.ipynb`.
 - **2024-11-09**: add study notes and checkpoints for `notebooks/Untitled3.ipynb`.
 - **2024-11-11**: add study notes and checkpoints for `notebooks/Untitled4.ipynb`.
+- **2024-11-11**: add study notes and checkpoints for `notebooks/Untitled4.ipynb`.
