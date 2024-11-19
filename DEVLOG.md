@@ -14,3 +14,4 @@
 - **2024-11-15**: verify local run and update notes for `notebooks/Untitled5.ipynb`.
 - **2024-11-16**: verify local run and update notes for `notebooks/Untitled5.ipynb`.
 - **2024-11-16**: review implementation details for `notebooks/Untitled6.ipynb`.
+- **2024-11-19**: review implementation details for `notebooks/labsheet2.ipynb`.
