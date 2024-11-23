@@ -17,3 +17,4 @@
 - **2024-11-19**: review implementation details for `notebooks/labsheet2.ipynb`.
 - **2024-11-20**: review implementation details for `notebooks/labsheet2.ipynb`.
 - **2024-11-22**: review implementation details for `notebooks/pandas.ipynb`.
+- **2024-11-23**: document test scenarios and behavior for `notebooks/pandas.ipynb`.
