@@ -20,3 +20,4 @@
 - **2024-11-23**: document test scenarios and behavior for `notebooks/pandas.ipynb`.
 - **2024-11-25**: refactor notes and review edge cases for `r-projects/labsheet6-import/.Rhistory`.
 - **2024-11-25**: add study notes and checkpoints for `r-projects/labsheet6-import/.Rhistory`.
+- **2024-11-27**: review implementation details for `r-projects/labsheet6-import/import.Rproj`.
