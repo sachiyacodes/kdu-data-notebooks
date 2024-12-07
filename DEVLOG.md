@@ -25,3 +25,4 @@
 - **2024-11-30**: document test scenarios and behavior for `r-projects/labsheet6-import/labsheet6.R`.
 - **2024-12-03**: add study notes and checkpoints for `r-projects/labsheet6-import/.Rproj.user/DD78D25D/rmd-outputs`.
 - **2024-12-03**: refactor notes and review edge cases for `r-projects/labsheet6-import/.Rproj.user/DD78D25D/rmd-outputs`.
+- **2024-12-07**: review implementation details for `r-projects/labsheet6-import/.Rproj.user/DD78D25D/saved_source_markers`.
