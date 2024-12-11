@@ -27,3 +27,4 @@
 - **2024-12-03**: refactor notes and review edge cases for `r-projects/labsheet6-import/.Rproj.user/DD78D25D/rmd-outputs`.
 - **2024-12-07**: review implementation details for `r-projects/labsheet6-import/.Rproj.user/DD78D25D/saved_source_markers`.
 - **2024-12-07**: add study notes and checkpoints for `r-projects/labsheet6-import/.Rproj.user/DD78D25D/saved_source_markers`.
+- **2024-12-11**: document test scenarios and behavior for `r-projects/labsheet6-import/.Rproj.user/DD78D25D/jobs/DEB54205-output.json`.
