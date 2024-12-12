@@ -28,3 +28,4 @@
 - **2024-12-07**: review implementation details for `r-projects/labsheet6-import/.Rproj.user/DD78D25D/saved_source_markers`.
 - **2024-12-07**: add study notes and checkpoints for `r-projects/labsheet6-import/.Rproj.user/DD78D25D/saved_source_markers`.
 - **2024-12-11**: document test scenarios and behavior for `r-projects/labsheet6-import/.Rproj.user/DD78D25D/jobs/DEB54205-output.json`.
+- **2024-12-12**: verify local run and update notes for `r-projects/labsheet6-import/.Rproj.user/DD78D25D/jobs/DEB54205-output.json`.
